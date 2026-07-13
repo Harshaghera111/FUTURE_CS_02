@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿<div align="center">
 
 # 🛡️ Phishing Email Detection & Awareness System
@@ -418,3 +419,7 @@ This project is licensed under the **MIT License**.
 [![Task 02](https://img.shields.io/badge/Task-02%20Complete-brightgreen?style=flat-square)](https://github.com)
 
 </div>
+=======
+# FUTURE_CS_02
+Cyber Security Internship – Task 2: Phishing Email Detection &amp; Awareness System
+>>>>>>> 86e588344d05b2bcb4dc02652e398e224da4612b
